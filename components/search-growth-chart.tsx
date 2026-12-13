@@ -4,9 +4,9 @@ import type { Locale } from "@/lib/i18n";
 const Y_MAX = 2400;
 
 const SERIES = [
-  { id: "clicks", color: "#8ec5ff", values: [100, 480, 860, 1240, 1620, 2000] },
+  { id: "clicks", color: "#8ec5ff", values: [100, 400, 700, 1400, 1700, 2000] },
   { id: "impressions", color: "#5ddeaf", values: [100, 1067, 1483, 1676, 1350, 1212] },
-  { id: "ctr", color: "#f0c36a", values: [100, 45, 58, 74, 120, 165] },
+  { id: "ctr", color: "#f0c36a", values: [100, 37.5, 47.2, 83.5, 125.9, 165] },
 ] as const;
 
 const WIDTH = 640;
