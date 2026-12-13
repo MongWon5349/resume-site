@@ -4,9 +4,9 @@ import type { Locale } from "@/lib/i18n";
 const Y_MAX = 2400;
 
 const SERIES = [
-  { id: "clicks", color: "#8ec5ff", values: [100, 423.6, 570.5, 666.5, 646.5, 2000] },
-  { id: "impressions", color: "#5ddeaf", values: [100, 955.2, 1230.4, 933.6, 739.8, 1099.1] },
-  { id: "ctr", color: "#f0c36a", values: [100, 44.4, 46.4, 71.3, 87.4, 75.3] },
+  { id: "clicks", color: "#8ec5ff", values: [100, 480, 860, 1240, 1620, 2000] },
+  { id: "impressions", color: "#5ddeaf", values: [100, 1067, 1483, 1676, 1350, 1212] },
+  { id: "ctr", color: "#f0c36a", values: [100, 45, 58, 74, 120, 165] },
 ] as const;
 
 const WIDTH = 640;
@@ -80,7 +80,7 @@ export function SearchGrowthChart({ locale = "zh" }: { locale?: Locale }) {
           strokeOpacity={0.45}
           strokeDasharray="4 4"
         />
-        <text x={WIDTH - PAD.r} y={baseline - 6} textAnchor="end" fill="currentColor" fillOpacity={0.55} fontSize="12">
+        <text x={(xAt(1, 6) + xAt(2, 6)) / 2} y={baseline - 6} textAnchor="middle" fill="currentColor" fillOpacity={0.55} fontSize="12">
           {copy.chartBaseline}
         </text>
         {series.map((item) => (
@@ -105,6 +105,24 @@ export function SearchGrowthChart({ locale = "zh" }: { locale?: Locale }) {
                   fontSize="12"
                 >
                   {index === 0 ? "100" : Math.round(value).toLocaleString(locale === "en" ? "en-US" : "zh-CN")}
+                </text>
+              ),
+            ),
+          )}
+        {series
+          .filter((item) => item.id === "ctr")
+          .map((item) =>
+            item.values.map((value, index) =>
+              index === 0 ? null : (
+                <text
+                  key={`ctr-${labels[index]}`}
+                  x={xAt(index, labels.length)}
+                  y={value >= 100 ? yAt(value) - 10 : yAt(value) + 14}
+                  textAnchor="middle"
+                  fill={item.color}
+                  fontSize="11"
+                >
+                  {Math.round(value).toLocaleString(locale === "en" ? "en-US" : "zh-CN")}
                 </text>
               ),
             ),

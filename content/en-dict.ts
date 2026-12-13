@@ -61,8 +61,8 @@ export const enDict: Record<string, string> = {
   医疗分析: "Healthcare analytics",
   合同分析: "Contract analytics",
   供应链: "Supply chain",
-  "全站访问用户 10万+。SEO 从 7 月启动后，Google 搜索点击三个月内约 6.7 倍，日均从 6 月约 6 次升到 11 月 30 日约 120 次。2026-07-01 至 11-30 累计 10,696 次点击、363 万次展示。海外官网 2026-07-01 至 2026-11-30，PV 6.8 万，UV 8.4 万，用户遍及 166 个国家。国内官网 2026-08-12（百度统计上线后）至 2026-10-20，PV 5,816，平均访问时长 3 分 19 秒，外链占比 27.42%。":
-    "100k+ site visitors. After SEO launched in July, Google Search clicks rose about 6.7× in three months, and daily clicks went from about 6 in June to about 120 by 30 Nov. From 1 Jul to 30 Nov 2026 the total was 10,696 clicks and 3.63 million impressions. From 1 Jul to 30 Nov 2026 the overseas site had 68k page views and 84k visitors across 166 countries. From 12 Aug (when Baidu Analytics went live) to 20 Oct 2026, the China site had 5,816 page views, an average visit of 3 minutes 19 seconds, and 27.42% of traffic from external links.",
+  "全站访问用户 10万+。SEO 从 7 月启动后，Google 搜索点击三个月内约 12 倍，日均从 6 月约 6 次升到 11 月 30 日约 120 次。2026-07-01 至 11-30 累计 10,696 次点击、363 万次展示。海外官网 2026-07-01 至 2026-11-30，PV 6.8 万，UV 8.4 万，用户遍及 166 个国家。国内官网 2026-08-12（百度统计上线后）至 2026-10-20，PV 5,816，平均访问时长 3 分 19 秒，外链占比 27.42%。":
+    "100k+ site visitors. After SEO launched in July, Google Search clicks rose about 12× in three months, and daily clicks went from about 6 in June to about 120 by 30 Nov. From 1 Jul to 30 Nov 2026 the total was 10,696 clicks and 3.63 million impressions. From 1 Jul to 30 Nov 2026 the overseas site had 68k page views and 84k visitors across 166 countries. From 12 Aug (when Baidu Analytics went live) to 20 Oct 2026, the China site had 5,816 page views, an average visit of 3 minutes 19 seconds, and 27.42% of traffic from external links.",
   "2. 按 GEO 思路做比较页、定义页和 Reddit 信源向内容":
     "2. Built comparison pages, definition pages, and Reddit source-oriented content with a GEO lens",
   "把 GEO 做成可复测的运营闭环。用固定的 data agent 问题做引用基线，看回答引用哪些信源；据此把定义页和比较页写成站内可引用页面，把 Reddit 作为外部信源。Reddit 单独建设运营 Skill，把版规、双账号人设、选题标准和引用目标写进同一套规则，由 AI 按具体帖子定制主帖、嵌套回复和复盘。站内页面按文首定义、选型对比和可核对事实来写，并链回承接页，包括 ":
