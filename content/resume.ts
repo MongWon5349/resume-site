@@ -197,12 +197,12 @@ export const jobs: Job[] = [
         paragraphs: [
           [
             t(
-              "针对 ChatGPT 等回答引擎，按「可检索、可抽取、可核对」来写：比较页拦截选型问题，定义页写清 Data Agent 是什么、不是什么；Reddit 双账号在数据分析、SQL、AI Agent 品类讨论里贡献可核对的细节，并链到官网承接页，包括比较文、",
+              "把 GEO 做成可复测的运营闭环。用固定的 data agent 问题做引用基线，看回答引用哪些信源；据此把定义页和比较页写成站内可引用页面，把 Reddit 作为外部信源。Reddit 单独建设运营 Skill，把版规、双账号人设、选题标准和引用目标写进同一套规则，由 AI 按具体帖子定制主帖、嵌套回复和复盘。站内页面按文首定义、选型对比和可核对事实来写，并链回承接页，包括 ",
             ),
             a("What is a Data Agent", "https://infinisynapse.com/en/blog/what-is-a-data-agent"),
             t(" 和 "),
             a("Best Data Analysis Software", "https://infinisynapse.com/use-cases/best-data-analysis-software"),
-            t("。"),
+            t("；归档后用来排下一轮 SEO 优先级。"),
           ],
         ],
         profiles: [

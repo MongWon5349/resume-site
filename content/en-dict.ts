@@ -65,8 +65,10 @@ export const enDict: Record<string, string> = {
     "100k+ site visitors. After SEO launched in July, Google Search clicks rose about 6.7× in three months, and daily clicks went from about 6 in June to about 75 in the first half of November. From 1 Jul to 13 Dec 2026 the total was 6,522 clicks and 2.24 million impressions. From 1 Jul to 20 Oct 2026 the overseas site had 38k page views across 166 countries. From 12 Aug (when Baidu Analytics went live) to 20 Oct 2026, the China site had 5,816 page views, an average visit of 3 minutes 19 seconds, and 27.42% of traffic from external links.",
   "2. 按 GEO 思路做比较页、定义页和 Reddit 信源向内容":
     "2. Built comparison pages, definition pages, and Reddit source-oriented content with a GEO lens",
-  "针对 ChatGPT 等回答引擎，按「可检索、可抽取、可核对」来写：比较页拦截选型问题，定义页写清 Data Agent 是什么、不是什么；Reddit 双账号在数据分析、SQL、AI Agent 品类讨论里贡献可核对的细节，并链到官网承接页，包括比较文、":
-    "Wrote for answer engines such as ChatGPT around retrieval, extraction, and verifiable detail: comparison pages for vendor selection, definition pages on what a Data Agent is and is not. Two Reddit accounts contributed checkable detail in data analysis, SQL, and AI agent threads, and linked to site pages, including comparisons, ",
+  "把 GEO 做成可复测的运营闭环。用固定的 data agent 问题做引用基线，看回答引用哪些信源；据此把定义页和比较页写成站内可引用页面，把 Reddit 作为外部信源。Reddit 单独建设运营 Skill，把版规、双账号人设、选题标准和引用目标写进同一套规则，由 AI 按具体帖子定制主帖、嵌套回复和复盘。站内页面按文首定义、选型对比和可核对事实来写，并链回承接页，包括 ":
+    "Built GEO as a retestable operating loop. A fixed set of data-agent questions formed a citation baseline showing which sources the answers used. Definition and comparison pages became the on-site citable pages, and Reddit the external source. A dedicated Reddit skill encoded subreddit rules, two account personas, topic standards, and citation goals; AI drafted the post, nested replies, and retro for each thread. On-site pages open with a definition, a selection comparison, and checkable facts, then link back to the destination page, including ",
+  "；归档后用来排下一轮 SEO 优先级。":
+    "; the archive sets the next round of SEO priority.",
   " 和 ": " and ",
   "。": ".",
   "karma 4,957（172 条贡献）": "4,957 karma (172 contributions)",
