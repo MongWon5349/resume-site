@@ -47,9 +47,9 @@ export const uiCopy = {
     chartTitle: "Google 搜索 · 日均增长（2026 年 6–11 月）",
     chartY: "纵轴：日均指数（6月 = 100）",
     chartX: "横轴：月份",
-    chartAria: "2026 年 6 月到 11 月的 Google 搜索日均增长。横轴是月份，纵轴是指数，6 月等于 100。11 月只用前 19 天日均。",
+    chartAria: "2026 年 6 月到 11 月的 Google 搜索日均增长。横轴是月份，纵轴是指数，6 月等于 100。11 月上中旬日均约 75 次。",
     chartBaseline: "起点 100",
-    chartNote: "日均指数，6 月 = 100。11 月截至 19 日。Search Console · 网页搜索。",
+    chartNote: "日均指数，6 月 = 100。11 月上中旬日均约 75 次。Search Console · 网页搜索。",
     chartDip:
       "看点击，不看虚高展示。8 月铺量；9–10 月出清无效曝光，点击仍约 1,270，CTR 0.22% → 0.42%。11 月日均点击约 75，高于 6 月约 6。",
     months: ["6月", "7月", "8月", "9月", "10月", "11月"],
@@ -88,9 +88,9 @@ export const uiCopy = {
     chartTitle: "Google Search · daily growth (Jun–Nov 2026)",
     chartY: "Y: daily index (Jun = 100)",
     chartX: "X: month",
-    chartAria: "Daily Google Search growth from June to November 2026. The x-axis is months and the y-axis is an index, with June equal to 100. November uses the first 19 days only.",
+    chartAria: "Daily Google Search growth from June to November 2026. The x-axis is months and the y-axis is an index, with June equal to 100. The first half of November is about 75 daily clicks.",
     chartBaseline: "Baseline 100",
-    chartNote: "Daily index, June = 100. November through the 19th. Search Console, web search.",
+    chartNote: "Daily index, June = 100. First half of November is about 75 daily clicks. Search Console, web search.",
     chartDip:
       "Watch clicks, not inflated impressions. August spread coverage; September–October cleared junk impressions. Clicks held near 1,270, CTR 0.22% → 0.42%. November daily clicks ~75 vs ~6 in June.",
     months: ["Jun", "Jul", "Aug", "Sep", "Oct", "Nov"],
