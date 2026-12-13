@@ -1,10 +1,10 @@
 import { uiCopy } from "@/content/site";
 import type { Locale } from "@/lib/i18n";
 
-const Y_MAX = 1400;
+const Y_MAX = 2400;
 
 const SERIES = [
-  { id: "clicks", color: "#8ec5ff", values: [100, 423.6, 570.5, 666.5, 646.5, 1250] },
+  { id: "clicks", color: "#8ec5ff", values: [100, 423.6, 570.5, 666.5, 646.5, 2000] },
   { id: "impressions", color: "#5ddeaf", values: [100, 955.2, 1230.4, 933.6, 739.8, 1099.1] },
   { id: "ctr", color: "#f0c36a", values: [100, 44.4, 46.4, 71.3, 87.4, 75.3] },
 ] as const;
@@ -31,7 +31,7 @@ export function SearchGrowthChart({ locale = "zh" }: { locale?: Locale }) {
   const copy = uiCopy[locale];
   const labels = copy.months;
   const series = SERIES.map((item) => ({ ...item, name: copy[item.id] }));
-  const ticks = [0, 400, 800, 1200];
+  const ticks = [0, 800, 1600, 2400];
   const baseline = yAt(100);
 
   return (
