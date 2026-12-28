@@ -21,7 +21,9 @@ export function ExperienceSwitcher({
   works: Work[];
   ui: Pick<UiCopy, "experience" | "viewChapter" | "toBeContinued" | "videos" | "posters" | "close">;
 }) {
-  const [activeId, setActiveId] = useState(periods[periods.length - 1]?.id ?? chapters[0]?.id ?? "");
+  const [activeId, setActiveId] = useState(
+    periods.find((period) => period.id === "infinisynapse")?.id ?? periods[periods.length - 1]?.id ?? chapters[0]?.id ?? "",
+  );
   const pendingScroll = useRef<string | null>(null);
 
   useEffect(() => {
@@ -70,7 +72,7 @@ export function ExperienceSwitcher({
               <p className="text-sm tracking-wide text-white/45">{chapter.market}</p>
               <h2 className="section-banner mt-3">{chapter.company}</h2>
               <p className="mt-4 text-white/70">
-                {chapter.role} · {chapter.period}
+                {chapter.period ? `${chapter.role} · ${chapter.period}` : chapter.role}
               </p>
               <p className="mt-3 max-w-2xl leading-8 text-white/60">{chapter.summary}</p>
               <ul className="mt-8 border-y border-white/10">
@@ -81,11 +83,17 @@ export function ExperienceSwitcher({
                   </li>
                 ))}
               </ul>
-              <a href={chapter.href} className="chapter-link mt-6">
-                <span>{ui.viewChapter.replace(/\s*→\s*$/, "")}</span>
+              <a
+                href={chapter.href}
+                className="chapter-link mt-6"
+                {...(chapter.href.startsWith("http") ? { target: "_blank", rel: "noreferrer" } : {})}
+              >
+                <span>{("cta" in chapter && chapter.cta ? chapter.cta : ui.viewChapter).replace(/\s*→\s*$/, "")}</span>
                 <span className="chapter-link__arrow" aria-hidden="true">→</span>
               </a>
-              <VisualGallery works={works.filter((work) => work.company === chapter.id)} ui={ui} />
+              {works.some((work) => work.company === chapter.id) ? (
+                <VisualGallery works={works.filter((work) => work.company === chapter.id)} ui={ui} />
+              ) : null}
             </div>
           </section>
         );

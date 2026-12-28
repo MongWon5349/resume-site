@@ -28,7 +28,9 @@ export function Timeline({
   activeId?: string;
   onActiveChange?: (id: string) => void;
 }) {
-  const [internalId, setInternalId] = useState(periods[periods.length - 1].id);
+  const [internalId, setInternalId] = useState(
+    periods.find((period) => period.id === "infinisynapse")?.id ?? periods[periods.length - 1].id,
+  );
   const currentId = activeId ?? internalId;
   const select = (id: string) => {
     onActiveChange?.(id);
@@ -124,7 +126,9 @@ export function Timeline({
                   className={`h-3 w-3 shrink-0 rounded-full border-2 border-white transition duration-200 group-hover/node:scale-125 group-hover/node:border-[#f03434] group-hover/node:bg-[#f03434] ${selected ? "bg-white" : "bg-transparent"}`}
                 />
                 <span>
-                  <span className="block text-xs text-white/45 transition-colors duration-200 group-hover/node:text-[#f03434]">{period.years}</span>
+                  {period.years ? (
+                    <span className="block text-xs text-white/45 transition-colors duration-200 group-hover/node:text-[#f03434]">{period.years}</span>
+                  ) : null}
                   <span className={`whitespace-pre-line text-lg transition-colors duration-200 group-hover/node:text-[#f03434] ${selected ? "text-white" : "text-white/55"}`}>
                     {period.markerLabel ?? period.title}
                   </span>
@@ -152,17 +156,26 @@ export function Timeline({
 }
 
 function PeriodCard({ period, viewChapter }: { period: (typeof timelinePeriods)[number]; viewChapter: string }) {
+  const label = (period.cta ?? viewChapter).replace(/\s*→\s*$/, "");
+  const external = period.href?.startsWith("http");
   return (
     <div>
-      <p className="text-sm text-white/45">{period.years}</p>
-      <h3 className="mt-2 text-3xl tracking-tight">{period.title}</h3>
+      {period.years ? <p className="text-sm text-white/45">{period.years}</p> : null}
+      <h3 className={`${period.years ? "mt-2" : ""} text-3xl tracking-tight`}>{period.title}</h3>
       <p className="mt-2 text-white/70">{period.role}</p>
       {period.summary ? <p className="mt-3 max-w-sm leading-7 text-white/60">{period.summary}</p> : null}
       {period.href ? (
-        <Link href={period.href} className="chapter-link mt-4">
-          <span>{viewChapter.replace(/\s*→\s*$/, "")}</span>
-          <span className="chapter-link__arrow" aria-hidden="true">→</span>
-        </Link>
+        external ? (
+          <a href={period.href} className="chapter-link mt-4" target="_blank" rel="noreferrer">
+            <span>{label}</span>
+            <span className="chapter-link__arrow" aria-hidden="true">→</span>
+          </a>
+        ) : (
+          <Link href={period.href} className="chapter-link mt-4">
+            <span>{label}</span>
+            <span className="chapter-link__arrow" aria-hidden="true">→</span>
+          </Link>
+        )
       ) : null}
     </div>
   );

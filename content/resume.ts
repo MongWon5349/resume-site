@@ -111,7 +111,7 @@ export const metrics = [
 
 export const skills = [
   { name: "用户增长", detail: "拉新、激活、留存、付费，以及社群承接" },
-  { name: "内容与搜索", detail: "GEO / SEO：比较页与定义页、Reddit 信源向内容、多平台分发" },
+  { name: "内容与搜索", detail: "GEO / SEO：比较页与定义页、Reddit 信源向内容、页级质检、多平台分发" },
   {
     name: "渠道",
     detail: "小红书、抖音、微博、知乎、公众号、视频号、CSDN 博客、Instagram、Facebook、YouTube、X、Discord",
@@ -152,11 +152,20 @@ export const jobs: Job[] = [
               "基于 SEMrush、Ahrefs 公开流量和自建 SEO 基线完成渠道与竞品调研。2026 年 7 月按该判断启动内容体系，页面按「比较页 + 教程页 + 工具页 + 定义/场景页」组织，同一套主题同时服务 Google 排名和可被模型抽取的事实。覆盖英文博客、工具页和中文博客，三个月内国内外博客页面累计 2000+。",
             ),
           ],
+          [
+            t("上线前把页级质检写进同一套流程。作为 Infinite Growth 创始成员，把检测规则做成可公开使用的 "),
+            a("SEO Health Checker", "https://infinitegrowth.agency/en/seo-health-checker"),
+            t("（Web 页检、整站审计、Chrome 插件、CLI），并用它给 InfiniSynapse 博客排改写优先级。该工具获 InfiniSynapse × CSDN Vibe Coding 一等奖。"),
+          ],
         ],
         lines: [
           {
             label: "竞品调研",
             items: [{ label: "2026 渠道与竞品增长方案", href: "/work/infinisynapse/plan/index.html" }],
+          },
+          {
+            label: "检测工具",
+            items: [{ label: "SEO Health Checker", href: "https://infinitegrowth.agency/en/seo-health-checker" }],
           },
           {
             label: "英文",
@@ -567,7 +576,7 @@ export const education = {
 
 export const homeSkills = [
   { name: "增长", detail: "拉新、激活、留存、付费，以及社群承接" },
-  { name: "SEO / GEO", detail: "比较页与定义页、Reddit 信源向内容、多平台分发" },
+  { name: "SEO / GEO", detail: "比较页与定义页、Reddit 信源向内容、页级质检、多平台分发" },
   {
     name: "社媒",
     detail: "小红书、抖音、微博、知乎、公众号、视频号、CSDN 博客、Instagram、Facebook、YouTube、X、Discord",
@@ -594,11 +603,26 @@ export const homeChapters = [
     summary: "负责官网、SEO/GEO、内容、视频、社群和海内外增长，以及 ToB 售前。",
     href: "/work/infinisynapse",
     items: [
-      { skill: "SEO", result: "从 0 搭起搜索内容，三个月上线博客 2000+ 页，站点访问到 10 万+。" },
+      { skill: "SEO", result: "从 0 搭起搜索内容，三个月上线博客 2000+ 页，站点访问到 10 万+。页级质检用自研 SEO Health Checker。" },
       { skill: "GEO", result: "比较页、定义页按可抽取来写；Reddit 做信源向内容，复盘反哺 SEO 优先级。" },
       { skill: "社群", result: "建起并维护国内外社群，约 4,000 人，公众号粉丝 3000+。" },
       { skill: "黑客松", result: "设计并推动 Vibe Coding 黑客松，征集到 100+ 个已上线作品。" },
       { skill: "ToB 售前", result: "为企业客户做产品演示和使用手册，并把需求同步给产品。" },
+    ],
+  },
+  {
+    id: "infinite-growth",
+    company: "SEO Health Checker",
+    market: "独立项目 · Infinite Growth",
+    period: "",
+    role: "创始成员",
+    summary: "把 InfiniSynapse 内容上线的质检规则做成可公开使用的 SEO 检测工具，覆盖 Web 页检、整站审计、Chrome 插件与 CLI。",
+    href: "https://infinitegrowth.agency/en/seo-health-checker",
+    cta: "打开工具",
+    items: [
+      { skill: "产品", result: "免费在线 SEO 深度检测，支持 Web、Chrome 插件和 CLI 三种形态。" },
+      { skill: "用法", result: "给 InfiniSynapse 博客做上线前页级质检，并据此排改写优先级。" },
+      { skill: "成绩", result: "获 InfiniSynapse × CSDN Vibe Coding 一等奖。" },
     ],
   },
   {
@@ -620,6 +644,12 @@ export const homeChapters = [
 ];
 
 export const homeProjects = [
+  {
+    title: "SEO Health Checker",
+    result: "Infinite Growth 创始成员。免费 SEO 检测：Web、Chrome 插件与 CLI，用作内容上线质检。",
+    href: "https://infinitegrowth.agency/en/seo-health-checker",
+    link: "打开工具",
+  },
   {
     title: "SEO / GEO",
     result: "比较页与定义页服务搜索；Reddit 做信源向内容。",
@@ -905,13 +935,14 @@ export type TimelinePeriod = {
   role: string;
   summary: string;
   href?: string;
+  cta?: string;
 };
 
 export const timelinePeriods: TimelinePeriod[] = [
   {
     id: "wellcee",
-    start: 0.12,
-    end: 0.42,
+    start: 0.1,
+    end: 0.36,
     years: "2021.02 – 2025.08",
     title: "Wellcee",
     role: "国内 UGC 租房 · 海外获客",
@@ -920,12 +951,24 @@ export const timelinePeriods: TimelinePeriod[] = [
   },
   {
     id: "infinisynapse",
-    start: 0.58,
-    end: 0.88,
+    start: 0.48,
+    end: 0.74,
     years: "2025.11 – 2026.10",
     title: "InfiniSynapse",
     role: "海外 AI 产品 · ToB",
     summary: "搭建 SEO/GEO：比较页与定义页，Reddit 信源向内容。站点 10 万+ 访问；黑客松征集到 100+ 个上线作品。",
     href: "/work/infinisynapse",
+  },
+  {
+    id: "infinite-growth",
+    start: 0.82,
+    end: 0.92,
+    years: "",
+    markerLabel: "独立项目",
+    title: "SEO Health Checker",
+    role: "Infinite Growth · 创始成员",
+    summary: "免费 SEO 检测：Web、Chrome 插件与 CLI。InfiniSynapse 内容上线质检用的就是它。",
+    href: "https://infinitegrowth.agency/en/seo-health-checker",
+    cta: "打开工具",
   },
 ];

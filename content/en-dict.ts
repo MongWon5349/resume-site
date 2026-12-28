@@ -17,6 +17,10 @@ export const enDict: Record<string, string> = {
   内容与搜索: "Content & search",
   "GEO / SEO：比较页与定义页、Reddit 信源向内容、多平台分发":
     "GEO / SEO: comparison and definition pages, Reddit as source-oriented content, and multi-platform distribution",
+  "GEO / SEO：比较页与定义页、Reddit 信源向内容、页级质检、多平台分发":
+    "GEO / SEO: comparison and definition pages, Reddit as source-oriented content, page-level QA, and multi-platform distribution",
+  "比较页与定义页、Reddit 信源向内容、页级质检、多平台分发":
+    "Comparison and definition pages, Reddit as source-oriented content, page-level QA, and multi-platform distribution",
   "比较页与定义页、Reddit 信源向内容、多平台分发":
     "Comparison and definition pages, Reddit as source-oriented content, and multi-platform distribution",
   "SEO / GEO": "SEO / GEO",
@@ -48,6 +52,11 @@ export const enDict: Record<string, string> = {
   "1. 从 0 到 1 搭建 SEO 内容体系": "1. Built the SEO content system from zero",
   "基于 SEMrush、Ahrefs 公开流量和自建 SEO 基线完成渠道与竞品调研。2026 年 7 月按该判断启动内容体系，页面按「比较页 + 教程页 + 工具页 + 定义/场景页」组织，同一套主题同时服务 Google 排名和可被模型抽取的事实。覆盖英文博客、工具页和中文博客，三个月内国内外博客页面累计 2000+。":
     "Used SEMrush, public Ahrefs traffic, and an in-house SEO baseline to research channels and competitors. In July 2026 that became a system of comparison, tutorial, tool, and definition/use-case pages, written both for Google rankings and for facts models can extract. More than 2,000 blog pages shipped in three months across the English blog, tool pages, and Chinese blog.",
+  "上线前把页级质检写进同一套流程。作为 Infinite Growth 创始成员，把检测规则做成可公开使用的 ":
+    "Page-level QA went into the same shipping loop. As a founding member of Infinite Growth, I turned those checks into a public product, ",
+  "（Web 页检、整站审计、Chrome 插件、CLI），并用它给 InfiniSynapse 博客排改写优先级。该工具获 InfiniSynapse × CSDN Vibe Coding 一等奖。":
+    " (web page checks, site audits, a Chrome extension, and CLI), and used it to rank rewrite priority for the InfiniSynapse blog. The tool won first prize at InfiniSynapse × CSDN Vibe Coding.",
+  检测工具: "QA tool",
   竞品调研: "Competitor research",
   "2026 渠道与竞品增长方案": "2026 channel and competitor growth plan",
   英文: "English",
@@ -280,6 +289,28 @@ export const enDict: Record<string, string> = {
   "100+ 个已上线应用。": "100+ live apps.",
   "从 0 搭起搜索内容，三个月上线博客 2000+ 页，站点访问到 10 万+。":
     "Built search content from scratch, shipped 2,000+ blog pages in three months, and brought the site to 100k+ visitors.",
+  "从 0 搭起搜索内容，三个月上线博客 2000+ 页，站点访问到 10 万+。页级质检用自研 SEO Health Checker。":
+    "Built search content from scratch, shipped 2,000+ blog pages in three months, and brought the site to 100k+ visitors. Page-level QA used the in-house SEO Health Checker.",
+  "Infinite Growth 创始成员。免费 SEO 检测：Web、Chrome 插件与 CLI，用作内容上线质检。":
+    "Founding member at Infinite Growth. Free SEO checks on the web, as a Chrome extension, and via CLI; used as pre-publish QA.",
+  独立项目: "Side project",
+  "独立项目 · Infinite Growth": "Side project · Infinite Growth",
+  创始成员: "Founding member",
+  "Infinite Growth · 创始成员": "Infinite Growth · founding member",
+  "把 InfiniSynapse 内容上线的质检规则做成可公开使用的 SEO 检测工具，覆盖 Web 页检、整站审计、Chrome 插件与 CLI。":
+    "Turned InfiniSynapse's pre-publish QA rules into a public SEO checker covering web page checks, site audits, a Chrome extension, and CLI.",
+  "免费 SEO 检测：Web、Chrome 插件与 CLI。InfiniSynapse 内容上线质检用的就是它。":
+    "Free SEO checks on the web, as a Chrome extension, and via CLI. The same tool is the pre-publish QA for InfiniSynapse content.",
+  "免费在线 SEO 深度检测，支持 Web、Chrome 插件和 CLI 三种形态。":
+    "A free in-depth SEO checker in three forms: web, Chrome extension, and CLI.",
+  "给 InfiniSynapse 博客做上线前页级质检，并据此排改写优先级。":
+    "Used for pre-publish page-level QA on the InfiniSynapse blog, and to rank rewrite priority.",
+  "获 InfiniSynapse × CSDN Vibe Coding 一等奖。": "First prize at InfiniSynapse × CSDN Vibe Coding.",
+  产品: "Product",
+  用法: "Use",
+  成绩: "Outcome",
+  打开工具: "Open the tool",
+  "创始产品 · SEO 质检": "Founding product · SEO QA",
   "建起并维护国内外社群，约 4,000 人，公众号粉丝 3000+。":
     "Built and ran communities in China and overseas, about 4,000 people, with 3,000+ Official Account followers.",
   "设计并推动 Vibe Coding 黑客松，征集到 100+ 个已上线作品。":

@@ -19,6 +19,7 @@ export const uiCopy = {
   zh: {
     nav: [
       { href: "#infinisynapse", label: "InfiniSynapse" },
+      { href: "#infinite-growth", label: "独立项目" },
       { href: "#wellcee", label: "Wellcee" },
       { href: "#contact", label: "联系" },
     ],
@@ -58,6 +59,7 @@ export const uiCopy = {
   en: {
     nav: [
       { href: "#infinisynapse", label: "InfiniSynapse" },
+      { href: "#infinite-growth", label: "Side project" },
       { href: "#wellcee", label: "Wellcee" },
       { href: "#contact", label: "Contact" },
     ],
