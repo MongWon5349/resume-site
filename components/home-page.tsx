@@ -30,7 +30,7 @@ export function HomePage({ locale = "zh" }: { locale?: Locale }) {
           </div>
         </section>
 
-        <ExperienceSwitcher periods={site.timelinePeriods} chapters={site.homeChapters} works={site.visualWorks} ui={ui} />
+        <ExperienceSwitcher periods={site.timelinePeriods} chapters={site.homeChapters} works={site.visualWorks} projects={site.sideProjects} ui={ui} />
 
         <section id="education" className="scroll-mt-24 px-5 py-16 sm:px-8 lg:px-16 lg:py-14">
           <div className="mx-auto max-w-6xl">

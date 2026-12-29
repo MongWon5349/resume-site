@@ -1,9 +1,10 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { SideProjectGrid } from "@/components/side-project-grid";
 import { Timeline } from "@/components/timeline";
 import { VisualGallery } from "@/components/visual-gallery";
-import type { homeChapters, timelinePeriods, visualWorks } from "@/content/resume";
+import type { homeChapters, sideProjects, timelinePeriods, visualWorks } from "@/content/resume";
 import type { UiCopy } from "@/content/site";
 
 type Period = (typeof timelinePeriods)[number];
@@ -14,11 +15,13 @@ export function ExperienceSwitcher({
   periods,
   chapters,
   works,
+  projects,
   ui,
 }: {
   periods: Period[];
   chapters: Chapter[];
   works: Work[];
+  projects: typeof sideProjects;
   ui: Pick<UiCopy, "experience" | "viewChapter" | "toBeContinued" | "videos" | "posters" | "close">;
 }) {
   const [activeId, setActiveId] = useState(
@@ -69,31 +72,37 @@ export function ExperienceSwitcher({
             className={`scroll-mt-24 px-5 py-16 sm:px-8 lg:px-16 lg:py-14 ${selected ? "" : "hidden"}`}
           >
             <div className="mx-auto max-w-6xl">
-              <p className="text-sm tracking-wide text-white/45">{chapter.market}</p>
-              <h2 className="section-banner mt-3">{chapter.company}</h2>
-              <p className="mt-4 text-white/70">
-                {chapter.period ? `${chapter.role} · ${chapter.period}` : chapter.role}
-              </p>
-              <p className="mt-3 max-w-2xl leading-8 text-white/60">{chapter.summary}</p>
-              <ul className="mt-8 border-y border-white/10">
-                {chapter.items.map((item) => (
-                  <li key={item.skill} className="grid gap-1 border-b border-white/10 py-5 last:border-b-0 sm:grid-cols-[9rem_1fr] sm:gap-8">
-                    <h3 className="text-lg tracking-tight">{item.skill}</h3>
-                    <p className="leading-7 text-white/70">{item.result}</p>
-                  </li>
-                ))}
-              </ul>
-              <a
-                href={chapter.href}
-                className="chapter-link mt-6"
-                {...(chapter.href.startsWith("http") ? { target: "_blank", rel: "noreferrer" } : {})}
-              >
-                <span>{("cta" in chapter && chapter.cta ? chapter.cta : ui.viewChapter).replace(/\s*→\s*$/, "")}</span>
-                <span className="chapter-link__arrow" aria-hidden="true">→</span>
-              </a>
-              {works.some((work) => work.company === chapter.id) ? (
-                <VisualGallery works={works.filter((work) => work.company === chapter.id)} ui={ui} />
-              ) : null}
+              {chapter.id === "infinite-growth" ? (
+                <SideProjectGrid projects={projects} />
+              ) : (
+                <>
+                  <p className="text-sm tracking-wide text-white/45">{chapter.market}</p>
+                  <h2 className="section-banner mt-3">{chapter.company}</h2>
+                  <p className="mt-4 text-white/70">
+                    {chapter.period ? `${chapter.role} · ${chapter.period}` : chapter.role}
+                  </p>
+                  <p className="mt-3 max-w-2xl leading-8 text-white/60">{chapter.summary}</p>
+                  <ul className="mt-8 border-y border-white/10">
+                    {chapter.items.map((item) => (
+                      <li key={item.skill} className="grid gap-1 border-b border-white/10 py-5 last:border-b-0 sm:grid-cols-[9rem_1fr] sm:gap-8">
+                        <h3 className="text-lg tracking-tight">{item.skill}</h3>
+                        <p className="leading-7 text-white/70">{item.result}</p>
+                      </li>
+                    ))}
+                  </ul>
+                  <a
+                    href={chapter.href}
+                    className="chapter-link mt-6"
+                    {...(chapter.href.startsWith("http") ? { target: "_blank", rel: "noreferrer" } : {})}
+                  >
+                    <span>{("cta" in chapter && chapter.cta ? chapter.cta : ui.viewChapter).replace(/\s*→\s*$/, "")}</span>
+                    <span className="chapter-link__arrow" aria-hidden="true">→</span>
+                  </a>
+                  {works.some((work) => work.company === chapter.id) ? (
+                    <VisualGallery works={works.filter((work) => work.company === chapter.id)} ui={ui} />
+                  ) : null}
+                </>
+              )}
             </div>
           </section>
         );
