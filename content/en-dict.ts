@@ -293,23 +293,8 @@ export const enDict: Record<string, string> = {
     "Built search content from scratch, shipped 2,000+ blog pages in three months, and brought the site to 100k+ visitors. Page-level QA used the in-house SEO Health Checker.",
   "Infinite Growth 创始成员。免费 SEO 检测：Web、Chrome 插件与 CLI，用作内容上线质检。":
     "Founding member at Infinite Growth. Free SEO checks on the web, as a Chrome extension, and via CLI; used as pre-publish QA.",
-  "Vibe Coding 自研成果": "Vibe Coding builds",
-  "maidinhk 信息站": "maidinhk information site",
-  "香港外佣垂直信息站。零外链、零付费推广，3 个月核心关键词冲上 Google 首页。":
-    "A Hong Kong domestic-helper information site. No backlinks and no paid promotion; core keywords reached Google page one in 3 months.",
-  "独立站 SEO": "Independent-site SEO",
-  "OnePlusEmployment 博客站": "OnePlusEmployment blog",
-  "香港外佣资讯博客。围绕聘用流程、费用、法规与相处指南，为雇主提供实用内容。":
-    "A Hong Kong domestic-helper blog on hiring steps, fees, rules, and how employers and helpers work together.",
-  资讯博客: "Blog",
-  内容策略: "Content strategy",
-  "免费在线 SEO 深度检测工具。支持 Web 在线检测、Chrome 插件与 CLI 命令行三种形态。":
-    "A free in-depth SEO checker for the web, a Chrome extension, and the CLI.",
-  "SEO 工具": "SEO tool",
-  "Chrome 插件": "Chrome extension",
-  "maidinhk 信息站、OnePlusEmployment 博客站和 SEO Health Checker。":
-    "maidinhk, the OnePlusEmployment blog, and SEO Health Checker.",
-  查看项目: "View projects",
+  "把 InfiniSynapse 内容上线的质检规则做成可公开使用的 SEO 检测工具。":
+    "Turned InfiniSynapse's pre-publish QA rules into a public SEO checker.",
   独立项目: "Side project",
   "独立项目 · Infinite Growth": "Side project · Infinite Growth",
   创始成员: "Founding member",

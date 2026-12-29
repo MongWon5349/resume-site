@@ -612,13 +612,13 @@ export const homeChapters = [
   },
   {
     id: "infinite-growth",
-    company: "Vibe Coding 自研成果",
+    company: "SEO Health Checker",
     market: "独立项目 · Infinite Growth",
     period: "",
     role: "创始成员",
-    summary: "maidinhk 信息站、OnePlusEmployment 博客站和 SEO Health Checker。",
-    href: "#infinite-growth",
-    cta: "查看项目",
+    summary: "把 InfiniSynapse 内容上线的质检规则做成可公开使用的 SEO 检测工具，覆盖 Web 页检、整站审计、Chrome 插件与 CLI。",
+    href: "https://infinitegrowth.agency/en/seo-health-checker",
+    cta: "打开工具",
     items: [
       { skill: "产品", result: "免费在线 SEO 深度检测，支持 Web、Chrome 插件和 CLI 三种形态。" },
       { skill: "用法", result: "给 InfiniSynapse 博客做上线前页级质检，并据此排改写优先级。" },
@@ -644,31 +644,20 @@ export const homeChapters = [
 ];
 
 export const sideProjects = {
-  title: "Vibe Coding 自研成果",
+  title: "独立项目",
   items: [
     {
-      title: "maidinhk 信息站",
-      host: "maidinhk.com/blog",
-      href: "https://maidinhk.com/blog",
-      src: "/projects/maidinhk.png",
-      summary: "香港外佣垂直信息站。零外链、零付费推广，3 个月核心关键词冲上 Google 首页。",
-      tags: ["独立站 SEO", "Topic Cluster", "Contentful"],
-    },
-    {
-      title: "OnePlusEmployment 博客站",
-      host: "oneplusemployment.com/hub",
-      href: "https://oneplusemployment.com/hub",
-      src: "/projects/oneplus.png",
-      summary: "香港外佣资讯博客。围绕聘用流程、费用、法规与相处指南，为雇主提供实用内容。",
-      tags: ["资讯博客", "内容策略", "SEO"],
-    },
-    {
       title: "SEO Health Checker",
-      host: "infinitegrowth.agency",
-      href: "https://infinitegrowth.agency/seo-health-checker",
+      href: "https://infinitegrowth.agency/en/seo-health-checker",
       src: "/projects/seo-health.png",
-      summary: "免费在线 SEO 深度检测工具。支持 Web 在线检测、Chrome 插件与 CLI 命令行三种形态。",
-      tags: ["SEO 工具", "Chrome 插件", "CLI"],
+      role: "Infinite Growth · 创始成员",
+      summary: "把 InfiniSynapse 内容上线的质检规则做成可公开使用的 SEO 检测工具。",
+      points: [
+        { label: "产品", text: "免费在线 SEO 深度检测，支持 Web、Chrome 插件和 CLI 三种形态。" },
+        { label: "用法", text: "给 InfiniSynapse 博客做上线前页级质检，并据此排改写优先级。" },
+        { label: "成绩", text: "获 InfiniSynapse × CSDN Vibe Coding 一等奖。" },
+      ],
+      cta: "打开工具",
     },
   ],
 };
@@ -995,10 +984,10 @@ export const timelinePeriods: TimelinePeriod[] = [
     end: 0.92,
     years: "",
     markerLabel: "独立项目",
-    title: "Vibe Coding 自研成果",
+    title: "SEO Health Checker",
     role: "Infinite Growth · 创始成员",
-    summary: "maidinhk 信息站、OnePlusEmployment 博客站和 SEO Health Checker。",
-    href: "#infinite-growth",
-    cta: "查看项目",
+    summary: "免费 SEO 检测：Web、Chrome 插件与 CLI。InfiniSynapse 内容上线质检用的就是它。",
+    href: "https://infinitegrowth.agency/en/seo-health-checker",
+    cta: "打开工具",
   },
 ];
